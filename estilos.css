@@ -1,0 +1,162 @@
+/*navegador*/
+header {
+    width: 1280px;
+    height: 65px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(247, 247, 247);
+}
+
+header div {
+    display: flex;
+}
+
+
+header div a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+nav ul li:last-child a {
+    background-color: whitesmoke;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+/*portada*/
+#portada {
+    position: relative;
+    width: 960px;
+    height: 512px;
+    display: flex;
+}
+
+#portada img {
+    width: 928px;
+    height: 480px;
+    position: absolute;
+    border-radius: 8px;
+    top: 5%;
+}
+
+#texto-portada {
+    position: absolute;
+    bottom: 15%;
+    left: 3%;
+    color: white;
+}
+#texto-portada h1 {
+font-size: 60px;
+}
+#texto-portada p{
+    padding: 15px;
+    font-size: 25px;
+    font-weight: lighter;
+}
+
+#boton-menu {
+    position: absolute;
+    left: 3%;
+    bottom: 5%;
+    background-color: rgb(255, 123, 0);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#boton-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/*body-main*/
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    width: 1280px;
+    height: 1500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    background-color: white;
+    width: 960px;
+    height: 1207px;
+}
+
+/*Productos*/
+#productos {
+    display: flex;
+    gap: 20px;
+}
+
+#productos section {
+    width: 250px;
+}
+
+#productos img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+#productos h3 {
+    color: rgba(0, 0, 0, 0.741);
+}
+
+#productos section p {
+    color: gray;
+}
+
+/*historia*/
+#historia p {
+    color: rgba(0, 0, 0, 0.692);
+}
+
+/*footer*/
+footer {
+    width: 960px;
+}
+
+#legal {
+    display: flex;
+    justify-content: space-between;
+}
+
+#legal a {
+    text-decoration: none;
+    color: gray;
+}
+
+#redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#redes a img {
+    width: 20px;
+}
+
+footer p {
+    display: flex;
+    justify-content: center;
+    color: gray;
+}
